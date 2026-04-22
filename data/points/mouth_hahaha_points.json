@@ -1,0 +1,78 @@
+{
+  "Jaw": [
+    250,
+    370
+  ],
+  "Left Lip Corner": [
+    180,
+    315
+  ],
+  "Right Lip Corner": [
+    320,
+    315
+  ],
+  "Upper Left Lip": [
+    220,
+    296
+  ],
+  "Upper Right Lip": [
+    280,
+    296
+  ],
+  "Lower Left Lip": [
+    220,
+    330
+  ],
+  "Lower Right Lip": [
+    280,
+    330
+  ],
+  "Tongue": [
+    250,
+    325
+  ],
+  "Left Eyebrow": [
+    230,
+    150
+  ],
+  "Right Eyebrow": [
+    270,
+    150
+  ],
+  "Left Eyebrow_end": [
+    130,
+    150
+  ],
+  "Right Eyebrow_end": [
+    370,
+    150
+  ],
+  "Left Pupil": [
+    180,
+    200
+  ],
+  "Right Pupil": [
+    320,
+    200
+  ],
+  "Upper Left Eyelid": [
+    180,
+    160
+  ],
+  "Upper Right Eyelid": [
+    320,
+    160
+  ],
+  "Lower Left Eyelid": [
+    180,
+    235
+  ],
+  "Lower Right Eyelid": [
+    320,
+    235
+  ],
+  "Nose": [
+    250,
+    250
+  ]
+}

@@ -1,0 +1,34 @@
+Time: 03:24 AM Sunday
+User: I I I I I want to go to the
+Robot: Try saying "I want to go to the" slowly. We'll say it together slowly.
+Time: 03:33 AM Sunday
+User: I want to go to the
+Robot: Sounds fun! Where are you thinking of going? Tell me more so we can plan together!
+User: I want to go to the school
+Robot: That's great! You'll have so much fun learning and making new friends at school. Enjoy every moment!
+User: I want want want want want want want want want to go to the
+Robot: Try saying "I want to go to the" slowly. We'll say it together slowly.
+Time: 03:36 AM Sunday
+User: I want want want want want want to go to the
+Robot: Try saying "I want to go to the" slowly. We'll say it together slowly.
+User: I want to go to the
+Robot: You said 'i want to go to the' correctly! Great job! You said it perfectly!
+User: what do you know about high school
+Robot: High school is a fun time to make friends, learn new things, and discover your interests. Enjoy every moment!
+Time: 22:58 PM Sunday
+User: what do you know about high school
+Robot: High school is a fun time to make friends, learn new things, and discover what you enjoy. Enjoy every moment!
+User: I I I I I I I want to know more about my
+Robot: Try saying "I want to know more about my" slowly. We'll say it together slowly.
+User: I really want to hang out with my friend
+Robot: That's great! Reach out and make plans with them. Have fun when you meet up!
+Time: 23:28 PM Sunday
+User: he go to school with me everyday
+Robot: *He goes to school with me every day.*
+User: hello my name is Keith
+Robot: Hello Keith! It's great to meet you. How can I make your day brighter today?
+Time: 02:25 AM Monday
+User: I am from Vietnam
+Robot: That's wonderful! How is Vietnam today?
+User: I have a from Vietnam
+Robot: That's so interesting! Tell me more about Vietnam. What's your favorite thing about it?

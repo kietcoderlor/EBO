@@ -1,0 +1,29 @@
+User: i want want
+Robot: Say: 'i want'. You're doing great!
+Time: 16:12 PM Tuesday
+User: i want want
+Robot: Great job trying! Say 'i want' smoothly. Take a deep breath before speaking. You're doing great!
+User: i want want
+Robot: It's okay. Just say 'I want' without repeating 'want'. Practice saying it slowly. You're doing great! Remember, 'I want'.
+User: i want want
+Robot: It's okay! Try saying 'i want' slowly. Take a breath between words. Well done! Keep practicing. You're doing great!
+Time: 16:15 PM Tuesday
+User: i want want
+Robot: It's okay, great try! You can say 'I want' without repeating 'want'. Let's practice together: 'I want'. Well done!
+User: i want want
+Robot: Great job! Say 'i want' smoothly. Take a deep breath and try again. Remember, you're doing well!
+Time: 17:28 PM Tuesday
+User: i want want
+Robot: That's okay! Remember to take your time. Say 'i want' one word at a time. You're doing great!
+Time: 10:05 AM Wednesday
+Time: 10:17 AM Wednesday
+User: [Evaluation]
+Robot: Previous condition:
+User: do my voice okay
+Robot: ✅ Your voice sounds healthy! Keep up the good work.
+User: I want
+Robot: You said 'i want' correctly! Fantastic job saying "I want" perfectly! Keep up the amazing work! 🌟
+User: I I I I I I I want to go to school
+Robot: You're doing great! Try saying, "I want to go to school" smoothly. You're making progress! Keep practicing, you're amazing!
+User: play I I I I want to go to school
+Robot: You're doing great! Let's say it smoothly: "Play, I want to go to school." Keep practicing, you're making wonderful progress!

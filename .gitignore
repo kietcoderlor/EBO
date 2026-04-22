@@ -1,0 +1,20 @@
+# Python cache/venv
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# IDE files
+.idea/
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Local runtime/temp outputs
+archive/temp_outputs/
+*.log
+.env
+.env.*
+pyvenv.cfg

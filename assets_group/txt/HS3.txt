@@ -1,0 +1,30 @@
+User: i i really want to go to school
+Robot: You're doing great! Remember to take a deep breath and try saying 'I really want to go to school' smoothly. Keep practicing.
+User: i i really want to go to school
+Robot: Try saying "i really want to go to school" slowly. We'll say it together slowly. You're doing great—keep practicing!
+User: i i really want to go to school
+Robot: Try saying "i really want to go to school" slowly. We'll say it together slowly. Practice makes perfect.
+User: i i really want to go to school
+Robot: Try saying "i really want to go to school" slowly. We'll say it together slowly. You're on the right track.
+User: i i really want to go to school
+Robot: Try saying "i really want to go to school" slowly. We can practice it together. You're on the right track.
+User: i i really want to go to school
+Robot: Try saying "i really want to go to school" slowly. We'll say it together slowly. Keep trying, you're making progress.
+User: i i really want to go to school
+Robot: Try saying "i really want to go to school" slowly. Let's try it together. Practice makes perfect.
+User: i i really want to go to school
+Robot: Try saying "i really want to go to school" slowly. Try repeating it with me. Keep trying, you're making progress.
+User: i i really want to go to school
+Robot: Try saying "i really want to go to school" slowly. Let's say it step by step. Practice makes perfect.
+User: i i really want to go to school
+Robot: Try saying "i really want to go to school" slowly. We can practice it together. Keep trying, you're making progress.
+User: i i really want to go to school
+Robot: Try saying "i really want to go to school" slowly. Let's try it together. You're doing great—keep practicing!
+User: i i really want to go to school
+Robot: Try saying "i really want to go to school" slowly. Try repeating it with me. You're doing great—keep practicing!
+User: play
+Robot: You said 'play' correctly! Great job saying "play" perfectly! Keep up the fantastic work!
+User: I really want to go to school
+Robot: You said 'i really want to go to school' correctly! Great job! You said it perfectly!
+User: I I really want to go go to school
+Robot: Try saying "I really want to go to school" slowly. Let's say it step by step. Keep trying, you're making progress.

@@ -1,0 +1,30 @@
+User: lower volume
+Robot: You said 'lower volume' correctly! Great job! You said it perfectly! Keep up the good work! 🌟👏
+User: I want want to go to school
+Robot: Try saying "I want to go to school" slowly. We'll say it together slowly. You're doing great—keep practicing!
+User: I really want to go to to
+Robot: Try saying "I really want to go to" slowly. We'll say it together slowly. Practice makes perfect.
+User: I really want to go
+Robot: You said 'i really want to go' correctly! Great job! You said it perfectly!
+User: I really want to go
+Robot: You said 'i really want to go' correctly! You said it perfectly! Great job! Your hard work is paying off! 🌟
+User: I really want to go too
+Robot: You said 'i really want to go too' correctly! Awesome job! You said it perfectly!
+User: I really want to go
+Robot: You said 'i really want to go' correctly! Fantastic job! You said it perfectly! Keep up the good work! 🌟👏
+User: I want to go to school
+Robot: You said 'i want to go to school' correctly! Great job! You said it perfectly!
+User: I want to go to school
+Robot: You said 'i want to go to school' correctly! You said it perfectly! Great job!
+User: I I want to go to school
+Robot: Try saying "I want to go to school" slowly. We'll say it together slowly. You're doing great—keep practicing!
+User: I I want to go to school everyday
+Robot: Try saying "I want to go to school everyday" slowly. We'll say it together slowly. You're doing great—keep practicing!
+User: I I want to go to school
+Robot: Try saying "I want to go to school" slowly. We'll say it together slowly.
+User: what do you know about fishing can you tell me more about
+Robot: You said 'what do you know about fishing can you tell me more about' correctly! You said it perfectly! Great job!
+User: do my voice okay
+Robot: ✅ Your voice sounds healthy! Keep up the good work.
+User: I want to know more about Roblox
+Robot: You said 'i want to know more about roblox' correctly! Amazing job! You said it perfectly! I'm so proud of you! Keep up the good work!

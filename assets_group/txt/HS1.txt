@@ -1,0 +1,30 @@
+Robot: That's okay. Try saying 'i want' slowly. You're doing great! Remember, it's okay to take your time. You can do it.
+Time: 15:58 PM Tuesday
+User: i want want
+Robot: That's okay! Just say 'i want'. Take a deep breath and try again. You're doing great! Keep practicing.
+User: i want want
+Robot: It's okay. Try saying 'i want' slowly. Take a deep breath before speaking. Practice speaking at a comfortable pace. Keep it up!
+User: i want want
+Robot: Say: 'i want'. You're doing great!
+Time: 16:12 PM Tuesday
+User: i want want
+Robot: Great job trying! Say 'i want' smoothly. Take a deep breath before speaking. You're doing great!
+User: i want want
+Robot: It's okay. Just say 'I want' without repeating 'want'. Practice saying it slowly. You're doing great! Remember, 'I want'.
+User: i want want
+Robot: It's okay! Try saying 'i want' slowly. Take a breath between words. Well done! Keep practicing. You're doing great!
+Time: 16:15 PM Tuesday
+User: i want want
+Robot: It's okay, great try! You can say 'I want' without repeating 'want'. Let's practice together: 'I want'. Well done!
+User: i want want
+Robot: Great job! Say 'i want' smoothly. Take a deep breath and try again. Remember, you're doing well!
+Time: 17:28 PM Tuesday
+User: i want want
+Robot: That's okay! Remember to take your time. Say 'i want' one word at a time. You're doing great!
+Time: 19:43 PM Tuesday
+User: i want want
+Robot: That's okay! Take a deep breath. Let's try saying 'i want' together. Great job! You can do it smoothly.
+Time: 19:54 PM Tuesday
+Time: 19:57 PM Tuesday
+User: i want want
+Robot: Try saying "i want" slowly. We'll say it together slowly. Practice makes perfect.

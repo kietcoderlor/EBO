@@ -1,0 +1,286 @@
+{
+  "he goes to school every day.": {
+    "type": "grammar",
+    "count": 1
+  },
+  "she is playing in the park.": {
+    "type": "grammar",
+    "count": 1
+  },
+  "she goes to school every day.": {
+    "type": "grammar",
+    "count": 1
+  },
+  "i want to go to your": {
+    "type": "fluency",
+    "count": 1
+  },
+  "I want to go to school": {
+    "type": "fluency",
+    "count": 5
+  },
+  "I want to go to": {
+    "type": "fluency",
+    "count": 1
+  },
+  "hey, go to the park.": {
+    "type": "grammar",
+    "count": 1
+  },
+  "she is playing in the world.": {
+    "type": "grammar",
+    "count": 1
+  },
+  "what do you know about the mafia?": {
+    "type": "grammar",
+    "count": 1
+  },
+  "I go to the": {
+    "type": "fluency",
+    "count": 1
+  },
+  "i want to know more about my": {
+    "type": "fluency",
+    "count": 3
+  },
+  "I want to know more about my": {
+    "type": "fluency",
+    "count": 3
+  },
+  "i play.": {
+    "type": "grammar",
+    "count": 1
+  },
+  "i want to play.": {
+    "type": "grammar",
+    "count": 1
+  },
+  "she plays in it.": {
+    "type": "grammar",
+    "count": 1
+  },
+  "she is playing.": {
+    "type": "grammar",
+    "count": 1
+  },
+  "she is playing in.": {
+    "type": "grammar",
+    "count": 1
+  },
+  "i want to know more about croc": {
+    "type": "fluency",
+    "count": 1
+  },
+  "I want to know more about Croc": {
+    "type": "fluency",
+    "count": 1
+  },
+  "what can i know about crocodiles?": {
+    "type": "grammar",
+    "count": 1
+  },
+  "she plays.": {
+    "type": "grammar",
+    "count": 1
+  },
+  "i wanted to.": {
+    "type": "grammar",
+    "count": 1
+  },
+  "please play in the garden.": {
+    "type": "grammar",
+    "count": 1
+  },
+  "she is lying in the bed.": {
+    "type": "grammar",
+    "count": 1
+  },
+  "please play in the sandbox.": {
+    "type": "grammar",
+    "count": 1
+  },
+  "he goes to school.": {
+    "type": "grammar",
+    "count": 2
+  },
+  "what do you know about pencils?": {
+    "type": "grammar",
+    "count": 1
+  },
+  "what do you know about crocodiles?": {
+    "type": "grammar",
+    "count": 3
+  },
+  "i want to go to": {
+    "type": "fluency",
+    "count": 0
+  },
+  "time to go to school": {
+    "type": "fluency",
+    "count": 0
+  },
+  "i want to go to school": {
+    "type": "fluency",
+    "count": 0
+  },
+  "i want to go to your country": {
+    "type": "fluency",
+    "count": 0
+  },
+  "what do you know about": {
+    "type": "fluency",
+    "count": 0
+  },
+  "what do you know about school can you tell me more about": {
+    "type": "fluency",
+    "count": 0
+  },
+  "i would love to": {
+    "type": "fluency",
+    "count": 0
+  },
+  "i want to go": {
+    "type": "fluency",
+    "count": 0
+  },
+  "i want to know more about pencil do you know anything": {
+    "type": "fluency",
+    "count": 0
+  },
+  "i want to know more about fishing": {
+    "type": "fluency",
+    "count": 0
+  },
+  "hello can you tell me more about a pen": {
+    "type": "fluency",
+    "count": 0
+  },
+  "what do you know about crocodile": {
+    "type": "fluency",
+    "count": 0
+  },
+  "i want to know more about cro": {
+    "type": "fluency",
+    "count": 0
+  },
+  "do you know about crocodile": {
+    "type": "fluency",
+    "count": 0
+  },
+  "do you know anything about crocodiles": {
+    "type": "fluency",
+    "count": 0
+  },
+  "i want to know more about animal": {
+    "type": "fluency",
+    "count": 0
+  },
+  "i want to know more about": {
+    "type": "fluency",
+    "count": 0
+  },
+  "i go to the": {
+    "type": "fluency",
+    "count": 0
+  },
+  "i want to do to go to": {
+    "type": "fluency",
+    "count": 0
+  },
+  "i want to go to the": {
+    "type": "fluency",
+    "count": 1
+  },
+  "what do you know about carl": {
+    "type": "fluency",
+    "count": 0
+  },
+  "what do you know about how": {
+    "type": "fluency",
+    "count": 0
+  },
+  "i want to go to bam bamboo": {
+    "type": "fluency",
+    "count": 0
+  },
+  "i want to make my own": {
+    "type": "fluency",
+    "count": 0
+  },
+  "i want to make my own style": {
+    "type": "fluency",
+    "count": 0
+  },
+  "i want to play in english": {
+    "type": "fluency",
+    "count": 0
+  },
+  "I want to play in English": {
+    "type": "fluency",
+    "count": 1
+  },
+  "i want to play an indian in english": {
+    "type": "fluency",
+    "count": 0
+  },
+  "i want to play a ding instrument can you tell me more about": {
+    "type": "fluency",
+    "count": 1
+  },
+  "I want to play a ding instrument can you tell me more about": {
+    "type": "fluency",
+    "count": 1
+  },
+  "i want to play a ding song can you tell me more about": {
+    "type": "fluency",
+    "count": 1
+  },
+  "I want to play a ding song can you tell me more about": {
+    "type": "fluency",
+    "count": 1
+  },
+  "i want to play in instruments can you tell me more": {
+    "type": "fluency",
+    "count": 1
+  },
+  "I want to play in instruments can you tell me more": {
+    "type": "fluency",
+    "count": 1
+  },
+  "i want to play an evening in english romance can you tell me more about": {
+    "type": "fluency",
+    "count": 0
+  },
+  "i want to play an evening in english can you tell me more about": {
+    "type": "fluency",
+    "count": 0
+  },
+  "i want to play anything in english woman can you tell me more about": {
+    "type": "fluency",
+    "count": 0
+  },
+  "i want i want to play": {
+    "type": "fluency",
+    "count": 1
+  },
+  "I want I want to play": {
+    "type": "fluency",
+    "count": 1
+  },
+  "do you know about crocodiles?": {
+    "type": "grammar",
+    "count": 1
+  },
+  "I want to go to the": {
+    "type": "fluency",
+    "count": 3
+  },
+  "i want to go to the school": {
+    "type": "fluency",
+    "count": 0
+  },
+  "he goes to school with me every day.": {
+    "type": "grammar",
+    "count": 1
+  }
+}
