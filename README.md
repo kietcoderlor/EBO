@@ -17,17 +17,6 @@ The current software supports three core usage modes:
 - Setup/Calibration (`Setup_app`)
 - Entertainment Frame Editor (`Ent_app`)
 
-## Mechanical and Hardware Context
-
-Based on your methods/procedure design:
-
-- Face system maps core facial muscle groups to servo control
-- Total mapped actuators: 24 servos (eyes, eyelids, eyebrows, jaw, lips, tongue, neck)
-- Mouth mechanism uses 11 servos for articulation-related shaping
-- Neck mechanism uses 2 MG996R servos for head orientation
-- Webcam (Logitech C270) is used for user face tracking and interaction
-- Vowel shaping is aligned with IPA-inspired references for articulation support
-
 ## Software Integration
 
 EBO software combines multiple AI modules:
